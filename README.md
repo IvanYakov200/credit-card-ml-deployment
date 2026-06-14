@@ -371,22 +371,22 @@ Docker Compose используется как простой вариант л�
 После публикации образа на Docker Hub ссылку нужно указать здесь:
 
 ```text
-https://hub.docker.com/r/<your-dockerhub-login>/credit-default-api
+https://hub.docker.com/r/ivanyakov200/credit-default-api
 ```
 
 Пример команд для публикации:
 
 ```bash
 docker login
-docker tag credit-default-api:latest <your-dockerhub-login>/credit-default-api:latest
-docker push <your-dockerhub-login>/credit-default-api:latest
+docker tag credit-default-api:latest ivanyakov200/credit-default-api:latest
+docker push ivanyakov200/credit-default-api:latest
 ```
 
 После этого любой пользователь сможет скачать и запустить образ:
 
 ```bash
-docker pull <your-dockerhub-login>/credit-default-api:latest
-docker run --rm -p 5001:5001 <your-dockerhub-login>/credit-default-api:latest
+docker pull ivanyakov200/credit-default-api:latest
+docker run --rm -p 5001:5001 ivanyakov200/credit-default-api:latest
 ```
 
 ## Логирование
