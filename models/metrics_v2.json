@@ -1,0 +1,8 @@
+{
+  "model_version": "v2",
+  "model_type": "random_forest",
+  "f1_default_class": 0.5409892770667589,
+  "precision_default_class": 0.5,
+  "recall_default_class": 0.5892991710625471,
+  "roc_auc": 0.7747716483168796
+}

@@ -1,0 +1,28 @@
+credit-card-ml-deployment/
+├── app/
+│   ├── __init__.py
+│   ├── api.py
+│   └── model_handler.py
+├── src/
+│   ├── __init__.py
+│   ├── data_loader.py
+│   ├── train_model.py
+│   ├── sample_request.py
+│   └── convert_to_onnx_notes.py
+├── models/
+├── data/
+│   ├── raw/
+│   └── processed/
+├── tests/
+│   └── test_api.py
+├── docker/
+│   └── Dockerfile
+├── docs/
+│   ├── ARCHITECTURE.md
+│   └── AB_TEST_PLAN.md
+├── logs/
+├── requirements.txt
+├── Dockerfile
+├── docker-compose.yml
+├── ab_test_plan.md
+└── README.md
